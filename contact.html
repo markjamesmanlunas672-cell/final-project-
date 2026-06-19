@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+```
+<!-- NAVBAR -->
+<nav>
+    <a class="nav-logo" href="index.html">MJM</a>
+    <button class="hamburger" id="menuBtn">
+        <span></span><span></span><span></span>
+    </button>
+
+    <ul id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="qualifications.html">Qualifications</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- PAGE CONTENT -->
+<div class="page">
+
+    <!-- CONTACT SECTION -->
+    <div class="card" style="margin-bottom: 25px;">
+
+        <h2>MY CONTACT</h2>
+
+        <div class="contact">
+
+            <div class="contact-text">
+                <p>Email: your@email.com</p>
+                <p>Phone: 09XXXXXXXXX</p>
+                <p>Facebook: Your Facebook</p>
+            </div>
+
+            <div class="contact-box">
+                <img src="1st pic.jpg" alt="Profile Picture">
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- THANK YOU SECTION -->
+    <div class="card thankyou">
+        <h1>THANK YOU!</h1>
+    </div>
+
+</div>
+
+<script>
+    document.getElementById("menuBtn").addEventListener("click", function () {
+        document.getElementById("navMenu").classList.toggle("open");
+    });
+</script>
+```
+
+</body>
+</html>

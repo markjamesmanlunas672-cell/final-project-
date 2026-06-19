@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+```
+<!-- NAVBAR -->
+<nav>
+    <a class="nav-logo" href="index.html">MJM</a>
+
+    <button class="hamburger" id="menuBtn">
+        <span></span><span></span><span></span>
+    </button>
+
+    <ul id="navMenu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="qualifications.html">Qualifications</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- PAGE CONTENT -->
+<div class="page">
+    <div class="card hero">
+
+        <!-- PROFILE IMAGE -->
+        <div class="hero-image">
+            <img src="1st pic.jpg" alt="Mark James Manlunas">
+        </div>
+
+        <!-- HERO TEXT -->
+        <div class="hero-text">
+            <h1 id="title"></h1>
+            <h2>MARK JAMES MANLUNAS</h2>
+            <button id="exploreBtn">EXPLORE NOW</button>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    /* HAMBURGER TOGGLE */
+    document.getElementById("menuBtn").addEventListener("click", function () {
+        document.getElementById("navMenu").classList.toggle("open");
+    });
+
+    /* EXPLORE BUTTON */
+    document.getElementById("exploreBtn").addEventListener("click", function () {
+        window.location.href = "about.html";
+    });
+
+    /* TYPING EFFECT */
+    const title = document.getElementById("title");
+    const text = "My Portfolio";
+    let i = 0;
+
+    function typing() {
+        if (i < text.length) {
+            title.innerHTML += text.charAt(i);
+            i++;
+            setTimeout(typing, 100);
+        }
+    }
+
+    typing();
+</script>
+```
+
+</body>
+</html>
